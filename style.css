@@ -1,0 +1,16 @@
+body {
+    background: #f7faff;
+}
+.table th, .table td {
+    vertical-align: middle;
+}
+input[type="text"], input[type="number"] {
+    min-width: 100px;
+}
+.list-group-item form input[type="text"] {
+    width: 180px;
+    display: inline-block;
+}
+.btn-sm {
+    min-width: 70px;
+}
